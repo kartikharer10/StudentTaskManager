@@ -1,0 +1,30 @@
+{% extends 'layout.html'%}
+{% block content %}
+    <h2>Attendance Summary</h2>
+    <table id="attendance_summary_table" class="table table-bordered table-striped mt-4">
+        <thead class="table-dark">
+            <tr>
+                
+                <th>Date</th>
+                <th>Total Records</th>
+                <th>Present</th>
+                <th>Absend</th>
+                <th>Leave</th>
+                
+            </tr>
+        </thead>
+         <tbody>
+            {% for record in attendance_summary_records%}
+          
+            <tr>
+                <td>{{ record.attendance_date}}</td>
+                <td>{{ record.total_records}}</td>
+                <td>{{ record.present_count}}</td>
+                <td>{{ record.absent_count}}</td>
+                <td>{{ record.leave_count}}</td>
+                
+            </tr>
+            {% endfor %}
+        </tbody>
+
+{%endblock%}
