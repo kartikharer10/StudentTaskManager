@@ -1,6 +1,6 @@
 ## Student Task Manager
 
-## Student Task Manager is a biginner-friendly  backend web application developed using:
+Student Task Manager is a biginner-friendly  backend web application developed using:
 
 - Python 
 - Flask
